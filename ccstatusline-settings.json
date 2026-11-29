@@ -1,0 +1,54 @@
+{
+  "version": 3,
+  "lines": [
+    [
+      { "id": "a1", "type": "custom-text", "customText": "🔋 Ctx: ", "merge": true },
+      { "id": "a2", "type": "context-bar", "rawValue": true, "bold": true, "color": "gradient:hex:22c55e,hex:eab308,hex:ef4444", "metadata": { "display": "progress-short" } }
+    ],
+    [
+      { "id": "a4", "type": "custom-text", "customText": "🤖 ", "merge": true },
+      { "id": "a5", "type": "model", "rawValue": true, "bold": true, "color": "hex:00d4ff" },
+      { "id": "a6", "type": "separator", "character": " │ ", "color": "hex:475569" },
+      { "id": "a7", "type": "custom-text", "customText": "🧠 ", "merge": true },
+      { "id": "a8", "type": "thinking-effort", "rawValue": true, "bold": true, "color": "hex:c084fc" }
+    ],
+    [
+      { "id": "b1", "type": "custom-text", "customText": "📊 Q5h: ", "merge": true },
+      { "id": "b2", "type": "session-usage", "rawValue": true, "bold": true, "color": "gradient:hex:34d399,hex:fbbf24", "metadata": { "display": "slider", "cursor": "true" } },
+      { "id": "b3", "type": "separator", "character": " │ ", "color": "hex:475569" },
+      { "id": "b4", "type": "custom-text", "customText": "⏳ R5h: ", "merge": true },
+      { "id": "b5", "type": "reset-timer", "rawValue": true, "color": "hex:f472b6" }
+    ],
+    [
+      { "id": "d1", "type": "custom-text", "customText": "📅 Sem: ", "merge": true },
+      { "id": "d2", "type": "weekly-usage", "rawValue": true, "color": "gradient:hex:60a5fa,hex:c084fc" },
+      { "id": "d3", "type": "separator", "character": " │ ", "color": "hex:475569" },
+      { "id": "d4", "type": "custom-text", "customText": "🗓️ Rsem: ", "merge": true },
+      { "id": "d5", "type": "weekly-reset-timer", "rawValue": true, "color": "hex:a78bfa", "metadata": { "compact": "true" } }
+    ],
+    [
+      { "id": "c1", "type": "custom-text", "customText": "📂 ", "merge": true },
+      { "id": "c2", "type": "current-working-dir", "rawValue": true, "color": "hex:60a5fa", "metadata": { "segments": "1" } }
+    ],
+    [
+      { "id": "c4", "type": "custom-text", "customText": "🐙 ", "merge": true },
+      { "id": "c5", "type": "git-origin-owner-repo", "rawValue": true, "bold": true, "color": "hex:e879f9" }
+    ]
+  ],
+  "flexMode": "full-until-compact",
+  "compactThreshold": 80,
+  "colorLevel": 3,
+  "inheritSeparatorColors": false,
+  "globalBold": false,
+  "gitCacheTtlSeconds": 5,
+  "minimalistMode": false,
+  "powerline": {
+    "enabled": false,
+    "separators": [""],
+    "separatorInvertBackground": [false],
+    "startCaps": [],
+    "endCaps": [],
+    "autoAlign": false,
+    "continueThemeAcrossLines": false
+  }
+}
